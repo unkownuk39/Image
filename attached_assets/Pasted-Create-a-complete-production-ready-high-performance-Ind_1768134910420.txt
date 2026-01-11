@@ -1,0 +1,152 @@
+Create a complete, production-ready, high-performance Indian electronics e-commerce
+website similar to mdcomputers.in, branded as “GamerzGalaxy”.
+
+GOAL:
+Build a scalable, SEO-optimized, mobile-first, heavy-traffic-ready online store
+focused on gaming and computer electronics for the Indian market.
+
+BUSINESS TYPE:
+• Online gaming & computer electronics store
+• B2C focused
+• INR (₹) pricing
+• Products:
+  – Gaming PCs
+  – Laptops
+  – PC Components (CPU, GPU, Motherboard, RAM, Storage, PSU, Cabinet)
+  – Monitors & Peripherals
+  – Accessories
+
+BRAND POSITIONING:
+• Luxury gaming presentation
+• MDComputers-style trust & layout
+• Budget-friendly pricing
+• Target audience: Gamers, PC builders, creators, professionals
+• Premium look without losing mass-market usability
+
+DESIGN & UI:
+• Clean, modern, tech-focused UI
+• Dark + light section mix
+• Gaming RGB accents & bold typography
+• Premium luxury feel
+• Smooth animations & micro-interactions
+• Fully responsive (mobile, tablet, desktop)
+• Easy to rebrand (logo, colors, name via config)
+
+HEADER & NAVIGATION:
+• Top bar:
+  – Customer care number
+  – Store location
+  – Login / Register
+  – Track order
+• Main header:
+  – Logo
+  – Advanced search with auto-suggest & popular searches
+  – Wishlist icon
+  – Cart icon with live item count
+• Mega menu:
+  – Components
+  – Laptops
+  – Gaming PCs
+  – Accessories
+  – Brands
+  – Deals
+  – Services
+
+HOMEPAGE:
+• Large hero banner slider (offers, festivals, launches)
+• Category cards with icons/images
+• Featured products
+• New arrivals
+• Best sellers
+• Gaming zone section
+• Brand showcase carousel
+• Deal of the Day with countdown timer
+• Trust badges (Genuine products, GST invoice, Secure payments)
+• Newsletter subscription
+• SEO-friendly content sections
+
+CATEGORY / PRODUCT LISTING:
+• Grid & list view toggle
+• Advanced filters:
+  – Brand
+  – Price range slider
+  – Rating
+  – Availability
+  – Technical specifications
+• Sorting:
+  – Price (low to high / high to low)
+  – Popularity
+  – Newest
+• Pagination + lazy loading
+
+PRODUCT DETAIL PAGE:
+• High-resolution image gallery with zoom
+• Optional product videos
+• Price with discount & savings
+• EMI options
+• Stock availability
+• Delivery pincode checker
+• Detailed specifications table
+• Compatibility information (for PC parts)
+• Warranty & return details
+• Reviews & ratings
+• Q&A section
+• Add to cart / Buy now
+• Wishlist
+• Related & upsell products
+
+CART & CHECKOUT:
+• Persistent cart (guest & logged-in users)
+• Coupon & offer system
+• Automatic GST calculation
+• Address management
+• Multiple payment methods:
+  – UPI
+  – Debit / Credit cards
+  – Net banking
+  – Wallets
+• Secure checkout flow
+• Order confirmation page + email
+
+USER ACCOUNT (MY ACCOUNT):
+• Dashboard
+• Profile management
+• Address book
+• Order history
+• Order tracking
+• Wishlist
+• Reviews submitted
+• Invoice downloads
+• Password & security settings
+
+ADMIN PANEL:
+• Secure admin login
+• Analytics dashboard
+• Product management (CRUD)
+• Category & brand management
+• Inventory & stock control
+• Order management
+• Customer management
+• Coupon & offer management
+• Banner & homepage control
+• Reviews moderation
+• GST & invoice management
+• Role-based access (Admin / Staff)
+
+SEARCH, PERFORMANCE & SEO:
+• Fast full-text search with auto-suggest
+• Filters inside search results
+• SEO-friendly URLs
+• Meta titles & descriptions
+• Product & review schema markup
+• Image optimization & lazy loading
+• CDN-ready architecture
+• Caching strategy for heavy traffic
+
+SECURITY & COMPLIANCE:
+• HTTPS
+• Secure authentication
+• Input validation
+• Protection against SQL injection & XSS
+• PCI-compliant payment flow
+• Privacy policy & terms pages
